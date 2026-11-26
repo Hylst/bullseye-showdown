@@ -1,12 +1,12 @@
-# Bullseye Showdown
+# Jeu de Fléchettes
 
 **Fléchettes 301 et 501, cible, doubles et checkout.**
 
-Bullseye Showdown est un simulateur de fléchettes en 301 ou 501. Déplacez le viseur sur la cible, maintenez le clic ou le doigt pour charger la puissance, puis relâchez autour de 72% pour un tir droit. Chaque volée compte trois fléchettes ; les zones simple, double, triple, bulle extérieure et bullseye sont reconnues. Pour gagner, la dernière fléchette doit tomber dans un double ou dans la bulle centrale. Le jeu suit les scores, la moyenne sur trois fléchettes, l'historique des lancers et un guide des règles.
+Jeu de Fléchettes est un simulateur de fléchettes en 301 ou 501. Déplacez le viseur sur la cible, maintenez le clic ou le doigt pour charger la puissance, puis relâchez autour de 72% pour un tir droit. Chaque volée compte trois fléchettes ; les zones simple, double, triple, bulle extérieure et bullseye sont reconnues. Pour gagner, la dernière fléchette doit tomber dans un double ou dans la bulle centrale. Le jeu suit les scores, la moyenne sur trois fléchettes, l'historique des lancers et un guide des règles.
 
 Joue ici : [games.hylst.fr/bullseye-showdown/](https://games.hylst.fr/bullseye-showdown/)
 
-![Bullseye Showdown](public/og-image.png)
+![Jeu de Fléchettes](public/og-image.png)
 
 ## Fonctionnalités
 
