@@ -1165,7 +1165,7 @@ export default function App() {
                 <span className="inline-block rounded-full bg-cyan-400/20 px-3 py-1 text-[11px] font-bold uppercase tracking-[0.25em] text-cyan-300 border border-cyan-400/30">
                   Bienvenue dans l'Arène
                 </span>
-                <h2 className="mt-1 text-2xl sm:text-3xl font-black text-white">Guide Rapide & Onboarding</h2>
+                <h2 className="mt-1 text-2xl sm:text-3xl font-black text-white">Guide Rapide</h2>
               </div>
               <button
                 type="button"
