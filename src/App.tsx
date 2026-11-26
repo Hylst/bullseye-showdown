@@ -453,7 +453,7 @@ export default function App() {
     let checkout = false;
     let nextMessage = "";
 
-    // GESTION DU REBOND/BUST ET SCORE DES FLECHETTES
+    // GESTION DU REBOND/DÉPASSEMENT ET SCORE DES FLÉCHETTES
     if (proposedRemaining < 0 || proposedRemaining === 1) {
       bust = true;
       soundManager.playBust();
@@ -462,7 +462,7 @@ export default function App() {
       nextOpeningScore = context.scores[nextPlayer];
       nextDartsUsed = 0;
       nextTurnThrows = [];
-      nextMessage = `❌ BUST (Trop de points) pour ${PLAYER_NAMES[context.currentPlayer]} sur ${hit.label}. On passe au ${PLAYER_NAMES[nextPlayer]}.`;
+      nextMessage = `❌ DÉPASSEMENT (Trop de points) pour ${PLAYER_NAMES[context.currentPlayer]} sur ${hit.label}. On passe au ${PLAYER_NAMES[nextPlayer]}.`;
       clearBoardSoon();
     } else if (proposedRemaining === 0) {
       // Pour gagner, il faut impérativement finir par un DOUBLE ou un BULLSEYE
