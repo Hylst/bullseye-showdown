@@ -115,7 +115,7 @@ function sectorPath(innerRadius: number, outerRadius: number, startAngle: number
 
 function describeHit(ring: RingType, segment: number | null) {
   if (ring === "MISS") return "Raté";
-  if (ring === "BULL") return "Dans le mille (Bullseye)";
+  if (ring === "BULL") return "Dans le mille";
   if (ring === "OUTER_BULL") return "Bulle extérieure";
   if (segment === null) return "Raté";
 
@@ -141,7 +141,7 @@ function getScoreForPoint(point: Point): ScoreHit {
   if (radius <= INNER_BULL_RADIUS) {
     return {
       score: 50,
-      label: "Dans le mille (Bullseye)",
+      label: "Dans le mille",
       ring: "BULL",
       multiplier: 2,
       segment: 25,
@@ -242,7 +242,7 @@ function getCheckoutHint(remaining: number) {
   if (remaining === 161) return "T20 • T17 • Bulle";
   if (remaining === 160) return "T20 • T20 • Double 20 (D20)";
 
-  if (remaining === 50) return "Victoire directe sur Bulle centrale (Bullseye) !";
+  if (remaining === 50) return "Victoire directe sur la bulle centrale !";
   if (remaining <= 40 && remaining % 2 === 0) return `Tir direct sur Double ${remaining / 2} (D${remaining / 2})`;
   if (remaining === 32) return "Fermeture classique : Double 16 (D16)";
   if (remaining === 24) return "Belle sortie : Double 12 (D12)";
@@ -927,7 +927,7 @@ export default function App() {
                           <p className="truncate text-sm font-bold text-white">{PLAYER_NAMES[throwItem.player]}</p>
                         </div>
                         <p className="mt-1 text-xs font-semibold text-slate-300">
-                          {throwItem.bust ? `💥 ${throwItem.label} (Bust)` : throwItem.checkout ? `🏆 ${throwItem.label} (Victoire)` : throwItem.label}
+                          {throwItem.bust ? `💥 ${throwItem.label} (dépassement)` : throwItem.checkout ? `🏆 ${throwItem.label} (Victoire)` : throwItem.label}
                         </p>
                       </div>
                       <div className="text-right">
@@ -1219,7 +1219,7 @@ export default function App() {
                 <div>
                   <h3 className="font-extrabold text-white sm:text-lg">La Règle de Fermeture (Double Sortie)</h3>
                   <p className="mt-1 text-slate-300">
-                    Pour remporter un match de 301 ou 501, votre score final doit tomber <strong>exactement à 0</strong> ET votre ultime fléchette doit atterrir dans un <strong>segment Double</strong> ou dans la <strong>Bulle centrale (Bullseye)</strong>. Un dépassement de points annule votre volée (Bust).
+                    Pour remporter un match de 301 ou 501, votre score final doit tomber <strong>exactement à 0</strong> ET votre ultime fléchette doit atterrir dans un <strong>segment Double</strong> ou dans la <strong>bulle centrale</strong>. Un dépassement de points annule votre volée.
                   </p>
                 </div>
               </div>
