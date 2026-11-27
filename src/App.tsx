@@ -1146,7 +1146,7 @@ export default function App() {
                   <span>✨ Crédits et Conception</span>
                 </h4>
                 <p className="mt-2 text-xs text-slate-300 leading-relaxed font-medium">
-                  Jeu de précision développé et conçu avec passion par <strong className="text-cyan-200">Hylst - Geoffroy en collaboration avec l'IA</strong>. Immersif avec physique de courbe et animations d'impact.
+                  Jeu de précision développé et conçu avec passion par <strong className="text-cyan-200">Hylst - Geoffroy en collaboration avec l'IA</strong>. Immersif avec déviation liée à la puissance et animations d'impact.
                 </p>
               </div>
             </div>
