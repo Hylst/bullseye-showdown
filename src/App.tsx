@@ -715,6 +715,9 @@ export default function App() {
                 <span className="rounded-full bg-slate-800 px-3 py-1 text-xs font-medium text-slate-300 border border-slate-700">
                   Créé par Hylst - Geoffroy avec IA
                 </span>
+                <span className="rounded-full bg-slate-800 px-3 py-1 text-xs font-medium text-slate-300 border border-slate-700">
+                  Graphismes générés par IA
+                </span>
               </div>
               <h1 className="text-3xl font-black tracking-tight sm:text-4xl text-transparent bg-clip-text bg-gradient-to-r from-white via-slate-200 to-cyan-300">
                 L'Arène des Fléchettes
@@ -1146,7 +1149,7 @@ export default function App() {
                   <span>✨ Crédits et Conception</span>
                 </h4>
                 <p className="mt-2 text-xs text-slate-300 leading-relaxed font-medium">
-                  Jeu de précision développé et conçu avec passion par <strong className="text-cyan-200">Hylst - Geoffroy en collaboration avec l'IA</strong>. Immersif avec déviation liée à la puissance et animations d'impact.
+                  Jeu de précision développé et conçu avec passion par <strong className="text-cyan-200">Hylst - Geoffroy en collaboration avec l'IA</strong>. Immersif avec déviation liée à la puissance et animations d'impact. Graphismes générés par IA.
                 </p>
               </div>
             </div>
